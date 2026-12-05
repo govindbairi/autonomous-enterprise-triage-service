@@ -1,0 +1,26 @@
+[
+  {
+    "ticket_id": "TKT-9001",
+    "sender": "ops@finbank-partner.com",
+    "subject": "URGENT: Payment gateway error ERR_GW_5042 on v3 checkout",
+    "body": "Our production checkout cluster has been throwing ERR_GW_5042 timeouts for the past 10 minutes affecting 400+ transactions. Please escalate to Payments Infrastructure immediately."
+  },
+  {
+    "ticket_id": "TKT-9002",
+    "sender": "admin@retailcorp.io",
+    "subject": "Need invoice copy for March subscription",
+    "body": "Hi team, could you please resend the PDF tax invoice for account ID ACC-4419 for last month's billing cycle? Thanks!"
+  },
+  {
+    "ticket_id": "TKT-9003",
+    "sender": "security@medtech.org",
+    "subject": "Suspicious API key activity detected on HSM FW-9920-X",
+    "body": "We observed unauthorized key rotation attempts triggering Status 0x8F lockout on appliance FW-9920-X. Requesting immediate security audit and token revocation."
+  },
+  {
+    "ticket_id": "TKT-9004",
+    "sender": "jane.doe@client.com",
+    "subject": "Quick question about something weird",
+    "body": "Hey, things seem kinda slow today when I click around the dashboard, maybe check it out whenever you get a chance?"
+  }
+]
